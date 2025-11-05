@@ -1,0 +1,16 @@
+{
+  "name": "todo-ts",
+  "version": "1.0.0",
+  "description": "A simple console-based Todo List application written in **TypeScript**.  \r It demonstrates how to use interfaces, classes, and basic TypeScript features.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
